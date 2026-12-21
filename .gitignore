@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+demo.net.xml
+results_*.csv
